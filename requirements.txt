@@ -1,0 +1,43 @@
+
+sqlalchemy-cockroachdb
+#2.9.5, 2.9.3, 2.8.4
+psycopg2-binary==2.9.5 
+pika
+Django
+bs4
+
+## Testcases
+fastapi==0.95.0
+pydantic==1.10.7
+uvicorn==0.21.1
+httpx==0.24.0
+aiosqlite
+mongomock
+
+
+mglearn
+nltk
+# scikit-learn
+
+
+## Django
+asgiref==3.7.2
+Django==4.2.6
+psycopg2-binary==2.9.9
+sqlparse==0.4.4
+tzdata==2023.3
+django-crispy-forms==2.1
+crispy-bootstrap5==2023.10
+django-allauth==0.60.1
+
+
+## Computer Vision
+torch
+torchvision
+imageio
+imageio[ffmpeg]
+
+
+
+
+

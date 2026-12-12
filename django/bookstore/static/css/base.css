@@ -1,0 +1,72 @@
+body {
+    min-height: 25rem;
+}
+
+h1 {
+    color: red;
+}
+
+img {
+    width: 100%;
+    height: 100%;
+}
+
+a {
+    padding: 5px;
+    text-decoration: none;
+}
+
+a:hover {
+    border-bottom: 2px solid red;
+    cursor: pointer;
+}
+
+a:active {
+    color: #fff;
+    background: red;
+    cursor: pointer;
+}
+
+
+nav li {
+    /* list-style: none; */
+    display: inline-block;
+}
+
+nav li:not(:last-child):after {
+    content: "|";
+}
+
+.container {
+    margin: 0 10%;
+    letter-spacing: 1px;
+}
+
+
+
+
+#logo {
+    height: 100px;
+    width: 100px;
+}
+
+#header {
+    padding: 20px;
+    background: rgba(125, 125, 125, 0.03);
+    border-bottom: 1px dotted rgba(125, 125, 125, 1);
+}
+
+#header > * {
+    display: inline-block;
+}
+
+#header > nav {
+    float: right;
+}
+
+#content {
+    margin-top: 20px;
+    padding: 20px;    
+}
+
+

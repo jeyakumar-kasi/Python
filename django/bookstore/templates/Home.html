@@ -1,0 +1,18 @@
+
+{% extends "_base.html" %}
+
+{% block title %} Dashboard {% endblock title %}
+
+
+{% block content %}
+    <h1>Books List</h1>
+    
+    <br /><br /><br /><br /><br /><br /><br /><br />
+    <div>
+        Last Login at: {{ user.last_login }}
+        <br />
+        {% if user.is_authenticated %}
+            <a href="{% url 'account_logout' %}">Logout</a> here.
+        {% endif %}
+    </div>
+{% endblock content %}
