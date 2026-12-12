@@ -5,6 +5,46 @@ Created on Fri Nov 18 10:52:45 2022
 @author: <jeyakumar.k@datafoundry.ai>
 """
 
+import random
+
+
+a = random.randint(10)
+
+print(a)
+
+# a =['A', ['v', 'C']]
+
+# b = a
+
+# a[1][1] = 'B'
+
+# print(a)
+# print(b)
+
+
+
+# def f():
+#     try:
+#         return 1
+#     finally:
+#         return 2
+
+# print(f())
+
+
+exit();
+import ast
+import json
+
+d = '[{"owner_id":100990,"owner_name":"Sam S/O Ggf","owner_type":"Financial Co-Applicant"},{"owner_id":100991,"owner_name":"Sam S/O Ggf-2","owner_type":"Financial Co-Applicant"},{"owner_id":100992,"owner_name":"Sam S/O Ggf-22","owner_type":"Financial Co-Applicant"},{"owner_id":905828,"owner_name":"Coopappone","owner_type":"Financial Co-Applicant"}]'
+d = json.loads(d)
+for dd in d:
+    print(dd, type(dd))
+
+
+exit();
+
+
 def login(a, b):
     def decorator(fn):
         def wrapper(*args, **kwargs):

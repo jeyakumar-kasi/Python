@@ -1,0 +1,14 @@
+{% extends "_base.html" %}
+{% load crispy_forms_tags %}
+
+{% block title %} Signup Form {% endblock title %}
+
+{% block content %}
+    <h1>Signup</h1>
+    <form method="post">
+        {% csrf_token %}
+        {{ form | crispy }}
+        <input type="submit" value="Submit"/>
+        <a href="{% url 'home_page' %}">Goto Home</a>
+    </form>
+{% endblock content %}

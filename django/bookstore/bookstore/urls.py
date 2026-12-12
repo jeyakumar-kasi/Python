@@ -21,9 +21,10 @@ urlpatterns = [
     path('admin/', admin.site.urls),
     
     # User Management
-    path('accounts/', include('django.contrib.auth.urls')),
+    # path('accounts/', include('django.contrib.auth.urls')),
     
     # local Apps
-    path('accounts/', include('accounts.urls')), # Custom Accounts's URLs.
+    # path('accounts/', include('accounts.urls')), # Custom Accounts's URLs. (./templates/registration/)
+    path('accounts/', include('allauth.urls')), #  (./templates/account/)
     path('', include('pages.urls'))
 ]

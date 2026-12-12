@@ -1,3 +1,7 @@
+body {
+    min-height: 25rem;
+}
+
 h1 {
     color: red;
 }
@@ -7,10 +11,38 @@ img {
     height: 100%;
 }
 
+a {
+    padding: 5px;
+    text-decoration: none;
+}
+
+a:hover {
+    border-bottom: 2px solid red;
+    cursor: pointer;
+}
+
+a:active {
+    color: #fff;
+    background: red;
+    cursor: pointer;
+}
+
+
+nav li {
+    /* list-style: none; */
+    display: inline-block;
+}
+
+nav li:not(:last-child):after {
+    content: "|";
+}
+
 .container {
     margin: 0 10%;
     letter-spacing: 1px;
 }
+
+
 
 
 #logo {
@@ -31,6 +63,7 @@ img {
 #header > nav {
     float: right;
 }
+
 #content {
     margin-top: 20px;
     padding: 20px;    

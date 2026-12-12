@@ -1,4 +1,6 @@
 .venv/
+.spyproject/
+*migrations/
 *.pyc
 *.csv
 *.pdf
